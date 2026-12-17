@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="./DETAIL.md">Technical Documentation</a> &nbsp;&bull;&nbsp;
-  <a href="../README.md">Main Project</a>
+  <a href="https://github.com/Shambhavi500/KRISHI-PRABANDH">Main Project</a>
 </p>
 
 ---
@@ -46,7 +46,11 @@ Thoughtfully localized interface supporting regional languages to ensure maximum
 
 ### Setup
 
-1. **Clone & Open:** Open the `Krishi Prabandh SwaSurvey App` directory in Android Studio.
+1. **Clone & Open:**
+   ```bash
+   git clone https://github.com/Shambhavi500/EPeekPahani.git
+   ```
+   Open the `EPeekPahani` folder in Android Studio.
 2. **Local Properties:** Ensure `local.properties` exists with your SDK path:
    ```properties
    sdk.dir=C\:\\Users\\YourUsername\\AppData\\Local\\Android\\Sdk
